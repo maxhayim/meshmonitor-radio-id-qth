@@ -13,8 +13,6 @@
 
 # 📟 Radio Identity + QTH
 
-**Website:** [maxhayim.github.io/meshmonitor-radio-id-qth](https://maxhayim.github.io/meshmonitor-radio-id-qth/)
-
 Radio Identity and QTH responder Script for [**MeshMonitor**](https://github.com/Yeraze/MeshMonitor), supporting **Ham, GMRS, CB, and Club** meshes over [**Meshtastic**](https://meshtastic.org/), [**MeshCore**](https://meshcore.io/), or any other mesh network MeshMonitor supports.
 
 This repository contains:
